@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    #msg {
+      color: #16a34a;  /* green */
+      margin-top: 10px;
+      display: block;
+      font-weight: 700;
+    }
+    a.btn, .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform .3s ease, background-color .3s ease, color .3s ease, box-shadow .3s ease;
+    }
+    a.btn:hover, .btn:hover, .btn:focus {
+      background-color: #ff004f;
+      color: #fff;
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,.15);
+    }
+  </style>
+
+    
+</head>
+<script src="https://kit.fontawesome.com/25631fd548.js" crossorigin="anonymous"></script>
+<body>
+    <!----- Header ----->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="personal-portfolio-img/images/logo1.png" class="logo" alt="Logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li> 
+                    <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+               <p>I am a <span class="role"></span></p>
+        <h1>Hi, I'm <span>Anwesha</span><br>From India</h1>
+
+            </div>
+        </div>
+    </div> 
+   
+
+    <!----- About ----->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="personal-portfolio-img/images/user1.png" alt="User">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Final-year Chemical Engineering student at NIT Durgapur with a strong interest in data analysis and data engineering.Skilled in problem-solving and eager to apply analytical thinking to real-world challenges.Aspiring to build a career at the intersection of engineering and data-driven technology.</p>
+                    
+                    <div class="tab-titles"> 
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>  
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Programming & Data Handling</span><br>Python, SQL (Advanced), C</li>
+                            <li><span>Data Analysis & Visualization</span><br>Pandas, NumPy, Matplotlib, Seaborn, Power BI, EDA</li>
+                            <li><span>Machine Learning & Modeling</span><br>Scikit-learn, MATLAB, Aspen</li>
+                            <li><span>Database & APIs</span><br>MySQL, REST APIs</li>
+                            <li><span>Web Scraping & Automation</span><br>Beautiful Soup, Requests</li>
+                            <li><span>Web Development (Dashboards & Tools)</span><br>Flask, React.js, HTML, CSS, JavaScript, Bootstrap 4</li>
+                            <li><span>Other</span><br>Data Structures & Algorithms</li>
+
+                            <li><span>Non-Technical Skills</span><br>MS Excel, PowerPoint, Adobe Illustrator, Adobe Photoshop, Prompt Engineering</li>
+
+                            <li><span>Soft Skills</span><br>Problem-Solving, Critical Thinking, Adaptability, Teamwork, Communication, Time Management, Leadership</li>
+
+                        </ul>
+                    </div> 
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Internship – IOCL Haldia (DYIP Block)</span><br>Summer 2025 (1 Month) – Worked on Distillate Yield Improvement Project, analyzed refinery processes, and studied heat exchanger operations.</li>
+
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2022 - 2026</span><br>B.Tech in Chemical Engineering from NIT Durgapur</li>
+                            <li><span>2022</span><br>12th (WBCHSE) – SRS High School</li>
+                            <li><span>2020</span><br>10th (WBSE) – SRS High School</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    
+    <!----- Service ----->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+             <div class="services-list">
+                <div>
+                    <i class="fa fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>Building responsive websites, dashboards, and interactive tools using React.js, Flask, HTML, CSS, JavaScript, and Bootstrap. Focus on functionality and clean UI.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa fa-bar-chart"></i>
+                    <h2>Data Analysis & Visualization</h2>
+                    <p>Analyzing datasets and creating meaningful insights using Python (Pandas, NumPy, Matplotlib, Seaborn) and Power BI. Expertise in EDA and dashboarding for decision-making.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa fa-database"></i>
+                    <h2>Data Science</h2>
+                    <p>Delivering data-driven solutions including predictive modeling, simulations, and advanced analytics. Skilled in Scikit-learn, MATLAB, and Aspen with strong problem-solving focus.</p>
+                    <a href="#">Learn more</a>
+                </div>
+ 
+</div>
+</div> 
+    <!---------portfolio---------->
+   <div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            
+            <!-- Project 1 -->
+            <div class="work">
+                <img src="personal-portfolio-img/images/work-1.png" alt="Portfolio Website">
+                <div class="layer">
+                    <h3>Portfolio Website</h3>
+                    <p>Developed a responsive portfolio using HTML, CSS, JavaScript, and basic React to showcase my projects and skills across devices.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="work">
+                <img src="personal-portfolio-img/images/work-2.png" alt="Loan Data Analysis">
+                <div class="layer">
+                    <h3>Loan Data Analysis & Visualization</h3>
+                    <p>Analyzed loan datasets with SQL and Power BI, designed dashboards with DAX to monitor loan trends, income distribution, and defaults.</p>
+                    <a href="https://github.com/Anwesha85/Loan-Analysis-DashBoard"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="work">
+                <img src="personal-portfolio-img/images/work-3.png" alt="House Price Prediction">
+                <div class="layer">
+                    <h3>House Price Prediction (ML)</h3>
+                    <p>Built an ML pipeline with scikit-learn (Linear Regression, Decision Tree, Random Forest), deployed with joblib for real-time predictions.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Button -->
+        <div class="btn-container">
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+</div>
+
+    <!-----------contact----------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>anweshabanerjee017@gmail.com</p>
+                    <p><i class="fa-solid fa-phone-volume"></i>6289280285</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        <a href="www.linkedin.com/in/anwesha-banerjee-b7ba49276"><i class="fa-brands fa-linkedin"></i></a>
+
+                    </div>
+                    <a href="personal-portfolio-img/images/my-cv.pdf" download  class="btn btn2">Download Cv</a>
+
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p> Copyright @ Anwesha.Made with <i class="fa-solid fa-heart"></i> by Easy Tutorials</p>
+             
+        </div>
+
+
+    </div>
+
+    <!----- Script ----->
+    <script src="https://kit.fontawesome.com/25631fd548.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents"); 
+
+        function opentab(tabname) { 
+            for (let tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (let tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+
+        var sidemeu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemeu.style.right = "0";
+        }    
+
+        function closemenu(){
+            sidemeu.style.right = "-200px"; 
+        }
+    </script> 
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbz3OAvOFAsz8r_BQDQfXMvY5EXbS--wwzt9Jf7xVzkq4H-ahtCCwMSKO6gL-0k2Q8Hr/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML ="Message sent successfully"
+                setTimeout(function(){
+                    msg.innerHTML =""
+                },5000)
+                form.reset()
+
+            })
+            .catch(error => console.error('Error!', error.message))
+    })
+    </script> 
+    <script>
+    /* ---------- Typed.js Animation ---------- */
+document.addEventListener("DOMContentLoaded", () => {
+  new Typed(".role", {
+    strings: ["Coder", "Data Scientist", "Developer","Data Analyst"],
+    loop: true,
+    typeSpeed: 100,
+    backSpeed: 80,
+    backDelay: 1000,
+  });
+});
+</script>
+       
+</body>
+</html>
